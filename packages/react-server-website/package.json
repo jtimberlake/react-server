@@ -21,6 +21,6 @@
     "react-server": "file:../react-server",
     "react-server-cli": "file:../react-server-cli",
     "react-server-data-bundle-cache": "file:../react-server-data-bundle-cache",
-    "remarkable": "^1.6.2"
+    "remarkable": "^2.0.0"
   }
 }
