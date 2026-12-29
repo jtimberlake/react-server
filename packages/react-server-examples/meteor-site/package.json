@@ -20,7 +20,7 @@
     "react-redux": "^4.4.6",
     "react-server": "^0.6.3",
     "react-server-redux": "^0.6.3",
-    "redux": "3.6.0",
+    "redux": "3.7.0",
     "redux-thunk": "2.1.0",
     "superagent": "1.8.4"
   },
